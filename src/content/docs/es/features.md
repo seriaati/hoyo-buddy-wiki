@@ -39,6 +39,7 @@ Todos los comandos de arriba son gratis. Los [patrocinadores](https://sponsor.se
 
 - Máxima prioridad en las colas de tareas automáticas (login diario, canje de códigos, Mimo Viajero, etc.)
 - Cuentas ilimitadas (gratis: 6)
+- Acceso anticipado a juegos recién soportados
 - Imágenes personalizadas ilimitadas por personaje (gratis: 5)
 - Generación ilimitada de imágenes con IA (gratis: 5 al día)
 - Tarjetas de build animadas para personajes con arte animado

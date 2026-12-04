@@ -39,6 +39,7 @@ Mọi lệnh ở trên đều miễn phí. [Nhà tài trợ](https://sponsor.ser
 
 - Ưu tiên cao nhất trong hàng đợi tác vụ tự động (điểm danh hằng ngày, đổi mã quà, Mimo Du Lịch, v.v.)
 - Không giới hạn số tài khoản (miễn phí: 6)
+- Truy cập sớm các game mới được hỗ trợ
 - Không giới hạn ảnh tự chọn cho mỗi nhân vật (miễn phí: 5)
 - Không giới hạn số lần tạo ảnh AI (miễn phí: 5 mỗi ngày)
 - Thẻ build động cho các nhân vật có ảnh động

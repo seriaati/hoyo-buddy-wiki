@@ -39,6 +39,7 @@ Every command above is free to use. [Sponsors](https://sponsor.seria.moe) help k
 
 - Top priority in auto task queues (daily check-in, code redemption, Traveling Mimo, etc.)
 - Unlimited accounts (free: 6)
+- Early access to newly supported games
 - Unlimited custom images per character (free: 5)
 - Unlimited AI image generation (free: 5 per day)
 - Animated build cards for characters with animated art
