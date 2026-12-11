@@ -1,5 +1,5 @@
 ---
-title: "Inicio"
+title: "Descripción general"
 ---
 
 ![Banner](../../../assets/images/branding/en_banner.png)

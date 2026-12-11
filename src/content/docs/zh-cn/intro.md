@@ -1,5 +1,5 @@
 ---
-title: "首页"
+title: "简介"
 ---
 
 ![Banner](../../../assets/images/branding/zh_CN_banner.png)

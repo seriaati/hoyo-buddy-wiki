@@ -1,5 +1,5 @@
 ---
-title: "首頁"
+title: "簡介"
 ---
 
 ![橫幅](../../../assets/images/branding/zh_TW_banner.png)

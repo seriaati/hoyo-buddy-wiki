@@ -1,5 +1,5 @@
 ---
-title: "Home"
+title: "Tổng quan"
 ---
 
 ![Banner](../../../assets/images/branding/vi_banner.png)

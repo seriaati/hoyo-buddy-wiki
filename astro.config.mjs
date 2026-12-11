@@ -76,7 +76,7 @@ export default defineConfig({
       // anchors. Relative links are errors too: Starlight emits ./page.md
       // as-is, which 404s, so link with /<locale>/<slug>/ instead.
       plugins: [starlightLinksValidator({ errorOnRelativeLinks: true })],
-      title: 'Hoyo Buddy',
+      title: 'Hoyo Buddy Docs',
       // Fallback for pages where no description can be derived from the body
       // (e.g. the release notes). Per-page descriptions come from src/routeData.ts.
       description:
