@@ -4,6 +4,45 @@ title: "Release Notes"
 
 Join our [Discord server](https://link.seria.moe/hb-dc) to get notified when new versions are released.
 
+## v1.20.0
+
+### New Features
+
+- Add Petit Planet support with `/check-in`, `/stats`, `/web-events`, `/redeem`, and auto code redemption. Adding Petit Planet accounts is sponsor-only for now.
+- (`/sponsor`) Add early access to newly supported games as a sponsor perk.
+- (`/challenge zzz`) Add Annihilation Simulacrum and Enigma of the Labyrinth cards.
+- (`/profile zzz`) Add Sunbringer, Kafka, and Robin card data, plus their skin and M6 card data.
+- (`/profile zzz`) Add animated character art for Sunbringer, Kafka, Robin, Claret, Roxy, Severian, and Phoenix.
+
+### Improvements
+
+- Menus now keep working after the bot restarts. Menus that are no longer active tell you to run the command again.
+- (`/settings`) Rework the Traveling Mimo settings: auto buy can now target all currency items or only the most expensive one, auto prize draw can be set to only use points auto buy won't need (sponsors), and the minimum points to keep now applies to auto buy too.
+- (`/settings`) Show the auto buy sniping sponsor perk in the Traveling Mimo settings.
+- (`/accounts`) Show the account limit and sponsor perks when a non-sponsor at the limit tries to add an account, with a button to log in again to refresh existing accounts.
+- (`/characters`) Show the current number on the characters per page button.
+- (`/build zzz`) Switching build sections now updates the same message instead of sending a new one.
+- (`/challenge genshin`) Soften the Stygian Onslaught light theme.
+- Auto code redemption no longer DMs you about codes that are locked to another region.
+- Auto tasks are no longer disabled when HoYoLAB returns a temporary network error; they're retried instead.
+
+### Bug Fixes
+
+- (`/profile zzz`) Fix errors when showing Sunbringer, and fix Sunbringer's crit rate.
+- (`/profile zzz`) Fix an error for players without a profile picture set.
+- (`/profile zzz`) Fix agent names sometimes showing as internal IDs (like `Avatar_...`).
+- (`/stats`) Fix the command not opening on the selected account.
+- (`/challenge`) Fix the Show UID toggle always starting off.
+- (`/search`) Fix weapon, TCG card, book, and light cone results losing their buttons and menus after interacting with them.
+- (`/search`) Fix the HSR character skill level cap being lowered after entering a lower level.
+- (`/accounts`) Fix the account menu showing old nicknames after editing one.
+- (`/mimo`) Disable the lottery draw button after your last draw.
+- Fix the next page button going past the last page.
+
+### Changelog
+
+See the [full list of changes](https://github.com/seriaati/hoyo-buddy/compare/v1.19.0...v1.20.0) on GitHub.
+
 ## v1.19.0
 
 ### New Features
