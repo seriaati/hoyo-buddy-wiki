@@ -4,6 +4,81 @@ title: "Ghi chú phát hành"
 
 Tham gia [Máy chủ Discord](https://link.seria.moe/hb-dc) của chúng tôi để nhận thông báo khi có phiên bản mới.
 
+## v1.20.0
+
+### Tính năng mới
+
+- Hỗ trợ Petit Planet với `/check-in`, `/stats`, `/web-events`, `/redeem` và tự động đổi mã. Hiện chỉ nhà tài trợ mới có thể thêm tài khoản Petit Planet.
+- (`/sponsor`) Thêm đặc quyền nhà tài trợ: truy cập sớm các trò chơi mới được hỗ trợ.
+- (`/challenge zzz`) Thêm thẻ Chiến Hủy Diệt Giả Lập và Mê Cung Quỷ Vực.
+- (`/profile zzz`) Thêm dữ liệu thẻ nhân vật Sunbringer, Kafka và Robin, cùng dữ liệu thẻ trang phục và M6.
+- (`/profile zzz`) Thêm ảnh động nhân vật cho Sunbringer, Kafka, Robin, Claret, Roxy, Severian và Phoenix.
+
+### Cải thiện
+
+- Menu giờ vẫn hoạt động sau khi bot khởi động lại. Menu đã hết hiệu lực sẽ nhắc bạn chạy lại lệnh.
+- (`/settings`) Làm lại cài đặt Mimo Du Lịch: tự động mua giờ có thể mua tất cả vật phẩm tiền tệ hoặc chỉ vật phẩm đắt nhất, tự động rút thưởng có thể chỉ dùng điểm mà tự động mua không cần đến (nhà tài trợ), và điểm tối thiểu cần giữ giờ cũng áp dụng cho tự động mua.
+- (`/settings`) Hiển thị đặc quyền nhà tài trợ Săn hàng ngay khi mở bán lại trong cài đặt Mimo Du Lịch.
+- (`/accounts`) Khi người chưa tài trợ đã đạt giới hạn tài khoản mà thử thêm tài khoản, hiển thị giới hạn tài khoản và các đặc quyền nhà tài trợ, kèm nút đăng nhập lại để làm mới các tài khoản đã có.
+- (`/characters`) Hiển thị số hiện tại trên nút số nhân vật mỗi trang.
+- (`/build zzz`) Chuyển giữa các mục build giờ cập nhật trên chính tin nhắn hiện tại thay vì gửi tin nhắn mới.
+- (`/challenge genshin`) Làm dịu chủ đề sáng của thẻ Ảo Cảnh Hiểm Ác.
+- Tự động đổi mã không còn gửi DM cho bạn về các mã chỉ dùng được ở khu vực khác.
+- Tác vụ tự động không còn bị tắt khi HoYoLAB trả về lỗi mạng tạm thời mà sẽ được thử lại.
+
+### Sửa lỗi
+
+- (`/profile zzz`) Sửa lỗi khi hiển thị Sunbringer, và sửa tỷ lệ bạo kích của Sunbringer.
+- (`/profile zzz`) Sửa lỗi với người chơi chưa đặt ảnh đại diện.
+- (`/profile zzz`) Sửa lỗi tên nhân vật đôi khi hiển thị thành ID nội bộ (như `Avatar_...`).
+- (`/stats`) Sửa lỗi lệnh không mở đúng tài khoản đã chọn.
+- (`/challenge`) Sửa lỗi nút bật/tắt Hiển thị UID luôn tắt khi mới mở lệnh.
+- (`/search`) Sửa lỗi kết quả vũ khí, lá bài Thất Thánh Triệu Hồi, sách và Nón Ánh Sáng mất nút và menu sau khi tương tác.
+- (`/search`) Sửa lỗi giới hạn cấp kỹ năng của nhân vật HSR bị giảm sau khi nhập cấp thấp hơn.
+- (`/accounts`) Sửa lỗi menu tài khoản vẫn hiển thị biệt danh cũ sau khi chỉnh sửa.
+- (`/mimo`) Vô hiệu hóa nút rút thưởng sau lượt rút cuối cùng.
+- Sửa lỗi nút trang tiếp theo vượt quá trang cuối.
+
+### Nhật ký thay đổi
+
+Xem [danh sách thay đổi đầy đủ](https://github.com/seriaati/hoyo-buddy/compare/v1.19.0...v1.20.0) trên GitHub.
+
+## v1.19.0
+
+### Tính năng mới
+
+- (`/diary`) Hỗ trợ Honkai: Star Rail.
+- (`/diary`) Lưu lại các tháng bạn đã xem để vẫn chọn được sau khi HoYoLAB không còn cung cấp (HoYoLAB chỉ giữ 3 tháng gần nhất).
+- (`/accompany`) Thêm phần tổng quan tất cả nhân vật, nơi bạn có thể thêm hoặc bỏ nhân vật tự động Ghé Thăm. Phần này mở mặc định khi chưa chọn nhân vật nào.
+- (`/accompany`) Thêm nút Đọc bài viết để nhận điểm Ghé Thăm từ nhiệm vụ đọc hằng ngày. Tự động Ghé Thăm của nhà tài trợ giờ cũng tự động đọc bài viết.
+- (`/profile hsr`) Hiển thị Tinh Hồn Kỳ Duyên trên thẻ nhân vật và thẻ đội.
+- (`/profile hsr`) Thêm dữ liệu thẻ nhân vật Aeon ★ Aha.
+- (`/accounts`) Thêm tùy chọn gửi lại email xác minh khi đăng nhập bằng email và mật khẩu.
+
+### Cải thiện
+
+- (`/diary`) Hiển thị thu nhập trung bình mỗi ngày, và so sánh các tháng theo thu nhập mỗi ngày để tháng hiện tại được so sánh công bằng.
+- (`/notes`) Hiển thị SMKP Dự Bị trong tổng quan thể lực.
+- (`/accompany`) Thêm gợi ý rằng nhân vật tự động Ghé Thăm cũng có thể được chọn từ danh sách trong `/settings`.
+
+### Sửa lỗi
+
+- (`/accounts`) Sửa lỗi không nhận được email xác minh sau khi hoàn thành captcha lúc đăng nhập bằng email và mật khẩu.
+- (`/profile`) Sửa lỗi khi hiển thị nhân vật và Nón Ánh Sáng mới ra mắt chưa có dữ liệu, và chỉnh lại thẻ HSR được vẽ khi thiếu dữ liệu.
+- Sửa lỗi các ký hiệu như ★ trong tên Aeon ★ Aha hiển thị thành ô vuông trên thẻ ở một số ngôn ngữ.
+- (`/gacha-log view`) Sửa lỗi nhân vật thường trú nhận được từ banner nhân vật Genshin bị tính là thắng 50/50 khi nhân vật đó từng xuất hiện trong Sử Ký Cầu Nguyện.
+- (`/gacha-log view`) Sửa lỗi ảnh trên thẻ tổng quan HSR bị kéo giãn.
+- (`/build genshin`) Sửa lỗi với nhân vật chưa có build, giờ sẽ hiển thị thông báo không tìm thấy.
+- (`/challenge`) Sửa lỗi khi xem lịch sử thử thách cũ.
+- (`/challenge`) Sửa lỗi khi nhấn nút Buff sau khi chuyển sang thử thách không có dữ liệu.
+- (`/lb akasha`) Sửa lỗi khi chuyển trang từ một trang trống.
+- (`/settings`) Sửa lỗi khi mở cài đặt Mimo Du Lịch lúc đang chọn tài khoản của trò chơi không được hỗ trợ.
+- (`/sponsor`) Thêm Nguyên Thạch vào mô tả đặc quyền Mimo Du Lịch.
+
+### Nhật ký thay đổi
+
+Xem [danh sách thay đổi đầy đủ](https://github.com/seriaati/hoyo-buddy/compare/v1.18.0...v1.19.0) trên GitHub.
+
 ## v1.18.0
 
 ### Tính năng mới

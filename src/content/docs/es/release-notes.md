@@ -4,6 +4,81 @@ title: "Notas de la versión"
 
 Únete a nuestro [servidor de Discord](https://link.seria.moe/hb-dc) para recibir notificaciones cuando se publiquen nuevas versiones.
 
+## v1.20.0
+
+### Nuevas Funciones
+
+- Se añadió compatibilidad con Petit Planet en `/check-in`, `/stats`, `/web-events`, `/redeem` y el canje automático de códigos. Por ahora, solo los patrocinadores pueden añadir cuentas de Petit Planet.
+- (`/sponsor`) Se añadió el acceso anticipado a los juegos recién añadidos como ventaja de patrocinador.
+- (`/challenge zzz`) Se añadieron tarjetas de Simulacro de aniquilación y Enigma del laberinto.
+- (`/profile zzz`) Se añadieron datos de tarjetas de Dama del Albor, Kafka y Robin, además de los datos de tarjetas de sus atuendos y de M6.
+- (`/profile zzz`) Se añadió arte animado de personajes para Dama del Albor, Kafka, Robin, Claret, Roxy, Severian y Phoenix.
+
+### Mejoras
+
+- Los menús ahora siguen funcionando después de que el bot se reinicie. Los menús que ya no están activos te indican que vuelvas a usar el comando.
+- (`/settings`) Se rediseñaron los ajustes de Mimo Viajero: la compra automática ahora puede abarcar todos los objetos de moneda o solo el más caro, el sorteo automático puede configurarse para usar solo los puntos que la compra automática no necesite (patrocinadores) y los puntos mínimos a mantener ahora también se aplican a la compra automática.
+- (`/settings`) Ahora se muestra la ventaja de patrocinador de compra instantánea al reponerse en los ajustes de Mimo Viajero.
+- (`/accounts`) Cuando alguien que no es patrocinador alcanza el límite de cuentas e intenta añadir otra, ahora se muestran el límite y las ventajas de patrocinador, junto con un botón para volver a iniciar sesión y actualizar las cuentas existentes.
+- (`/characters`) El botón de personajes por página ahora muestra el número actual.
+- (`/build zzz`) Al cambiar de sección de builds, ahora se actualiza el mismo mensaje en lugar de enviar uno nuevo.
+- (`/challenge genshin`) Se suavizó el tema claro de Conflagración Estigia.
+- El canje automático de códigos ya no te envía mensajes directos sobre códigos exclusivos de otra región.
+- Las tareas automáticas ya no se desactivan cuando HoYoLAB devuelve un error de red temporal; ahora se vuelven a intentar.
+
+### Corrección de errores
+
+- (`/profile zzz`) Se corrigieron errores al mostrar a Dama del Albor y se corrigió su probabilidad de crítico.
+- (`/profile zzz`) Se corrigió un error con los jugadores que no tienen una foto de perfil configurada.
+- (`/profile zzz`) Se corrigió que los nombres de los agentes a veces se mostraran como ID internos (como `Avatar_...`).
+- (`/stats`) Se corrigió que el comando no se abriera en la cuenta seleccionada.
+- (`/challenge`) Se corrigió que el interruptor Mostrar UID siempre empezara desactivado.
+- (`/search`) Se corrigió que los resultados de armas, cartas de TCG, libros y conos de luz perdieran sus botones y menús después de interactuar con ellos.
+- (`/search`) Se corrigió que el nivel máximo de habilidad de los personajes de HSR bajara después de introducir un nivel más bajo.
+- (`/accounts`) Se corrigió que el menú de cuentas mostrara los apodos antiguos después de editar uno.
+- (`/mimo`) Ahora el botón de sorteo se desactiva después de tu último sorteo.
+- Se corrigió que el botón de página siguiente avanzara más allá de la última página.
+
+### Registro de cambios
+
+Consulta la [lista completa de cambios](https://github.com/seriaati/hoyo-buddy/compare/v1.19.0...v1.20.0) en GitHub.
+
+## v1.19.0
+
+### Nuevas Funciones
+
+- (`/diary`) Se añadió compatibilidad con Honkai: Star Rail.
+- (`/diary`) Ahora se guardan los meses que has consultado, para que sigan disponibles aunque HoYoLAB deje de ofrecerlos (solo conserva los últimos 3 meses).
+- (`/accompany`) Se añadió un resumen de todos los personajes donde puedes añadir o quitar personajes de la compañía automática. Se abre de forma predeterminada cuando no se elige ningún personaje.
+- (`/accompany`) Se añadió un botón Leer artículos para conseguir puntos de compañía con la tarea diaria de lectura. La compañía automática de los patrocinadores ahora lee los artículos automáticamente.
+- (`/profile hsr`) Ahora se muestran los Eidolones fortuitos en las tarjetas de personajes y de equipo.
+- (`/profile hsr`) Se añadieron datos de tarjetas de Eón ★ Aha.
+- (`/accounts`) Se añadió una opción para reenviar el correo de verificación al iniciar sesión con correo y contraseña.
+
+### Mejoras
+
+- (`/diary`) Ahora se muestran tus ingresos medios por día, y los meses se comparan según los ingresos diarios para que la comparación con el mes actual sea justa.
+- (`/notes`) Ahora se muestra el Poder trazacaminos de reserva en el resumen de stamina.
+- (`/accompany`) Se añadió una indicación de que los personajes de la compañía automática también se pueden elegir de una lista en `/settings`.
+
+### Corrección de errores
+
+- (`/accounts`) Se corrigió que el correo de verificación no llegara después de completar el captcha al iniciar sesión con correo y contraseña.
+- (`/profile`) Se corrigieron errores al mostrar personajes y conos de luz recién lanzados cuyos datos aún no están disponibles, y se mejoró el aspecto de las tarjetas de HSR generadas con datos incompletos.
+- Se corrigió que símbolos como la ★ del nombre de Eón ★ Aha se mostraran como cuadros en las tarjetas en algunos idiomas.
+- (`/gacha-log view`) Se corrigió que un personaje estándar obtenido en el banner de personajes de Genshin contara como victoria en el 50/50 cuando había aparecido en un Gachapón recopilatorio.
+- (`/gacha-log view`) Se corrigió que el arte de la tarjeta de resumen de HSR apareciera estirado.
+- (`/build genshin`) Se corrigió un error con los personajes que aún no tienen builds; ahora se muestra el mensaje de que no se encontraron.
+- (`/challenge`) Se corrigió un error al ver el historial de desafíos anteriores.
+- (`/challenge`) Se corrigió un error al pulsar el botón de buffos después de cambiar a un desafío sin datos.
+- (`/lb akasha`) Se corrigió un error al cambiar de página desde una página vacía.
+- (`/settings`) Se corrigió un error al abrir los ajustes de Mimo Viajero con una cuenta de un juego no compatible seleccionada.
+- (`/sponsor`) Se añadieron las Protogemas a la descripción de la ventaja de Mimo Viajero.
+
+### Registro de cambios
+
+Consulta la [lista completa de cambios](https://github.com/seriaati/hoyo-buddy/compare/v1.18.0...v1.19.0) en GitHub.
+
 ## v1.18.0
 
 ### Nuevas Funciones
