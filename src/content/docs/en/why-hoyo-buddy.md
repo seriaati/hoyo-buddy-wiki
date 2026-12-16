@@ -12,7 +12,7 @@ Hoyo Buddy is designed from the ground up to support all (current and future) Ho
 
 ## It's Free
 
-Every command in Hoyo Buddy is free to use. We understand the frustration when developers lock fundamental features (like custom art for character build cards) behind a paywall, essentially forcing you to pay. That's why you never need to pay to use any of Hoyo Buddy's commands. Sponsors help keep the bot running and in development, and as a thank you they get extra perks on top, such as higher limits, top priority in auto tasks, and animated build cards. See [Sponsor perks](/en/features/#sponsor-perks) for the full list.
+Every command in Hoyo Buddy is free to use. We understand the frustration when developers lock fundamental features (like custom art for character build cards) behind a paywall, essentially forcing you to pay. That's why you never need to pay to use any of Hoyo Buddy's commands. Sponsors help keep the bot running and in development, and as a thank you they get extra perks on top, such as higher limits, top priority in auto tasks, and animated build cards. See [sponsor.seria.moe](https://sponsor.seria.moe) for more information.
 
 ## It's Easy to Use
 

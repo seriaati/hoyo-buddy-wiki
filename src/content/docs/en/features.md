@@ -35,16 +35,4 @@ Hoyo Buddy integrates features from all Hoyoverse games, supporting both HoYoLAB
 
 ## Sponsor perks
 
-Every command above is free to use. [Sponsors](https://sponsor.seria.moe) help keep Hoyo Buddy running and in development, and get these perks as a thank you:
-
-- Top priority in auto task queues (daily check-in, code redemption, Traveling Mimo, etc.)
-- Unlimited accounts (free: 6)
-- Early access to newly supported games
-- Unlimited custom images per character (free: 5)
-- Unlimited AI image generation (free: 5 per day)
-- Animated build cards for characters with animated art
-- Automatic gacha log imports every 6 hours (Genshin Impact and Zenless Zone Zero)
-- Auto accompany up to 10 characters per account (free: 1)
-- Sponsor role and access to the sponsor-only channel in the Discord server
-
-Use `/sponsor` in Discord to view these perks and your sponsor status.
+Every command above is free to use. Sponsors help keep Hoyo Buddy running and in development, and get perks as a thank you. For how to become a sponsor and the list of perks, see [sponsor.seria.moe](https://sponsor.seria.moe).
