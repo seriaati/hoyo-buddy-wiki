@@ -4,7 +4,7 @@ title: "Tổng quan"
 
 ![Banner](../../../assets/images/branding/vi_banner.png)
 
-Hoyo Buddy là một Discord bot với tính năng phong phú, dễ sử dụng với những thiết kế dẹp danh riêng cho những game Hoyoverse
+Tài liệu của Hoyo Buddy, cung cấp trợ giúp và thông tin cho người dùng.
 
 - [Thử ngay](/vi/getting-started/)
 - [Trang Web Chính Thức](https://hb.seria.moe/)
