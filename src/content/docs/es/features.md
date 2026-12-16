@@ -35,16 +35,4 @@ Hoyo Buddy integra funciones de todos los juegos de Hoyoverse, con soporte tanto
 
 ## Ventajas de patrocinador
 
-Todos los comandos de arriba son gratis. Los [patrocinadores](https://sponsor.seria.moe) ayudan a que Hoyo Buddy siga funcionando y en desarrollo, y como agradecimiento reciben estas ventajas:
-
-- Máxima prioridad en las colas de tareas automáticas (login diario, canje de códigos, Mimo Viajero, etc.)
-- Cuentas ilimitadas (gratis: 6)
-- Acceso anticipado a juegos recién soportados
-- Imágenes personalizadas ilimitadas por personaje (gratis: 5)
-- Generación ilimitada de imágenes con IA (gratis: 5 al día)
-- Tarjetas de build animadas para personajes con arte animado
-- Importación automática de registros del gacha cada 6 horas (Genshin Impact y Zenless Zone Zero)
-- Acompañamiento automático de hasta 10 personajes por cuenta (gratis: 1)
-- Rol de patrocinador y acceso al canal exclusivo para patrocinadores en el servidor de Discord
-
-Usa `/sponsor` en Discord para ver estas ventajas y tu estado de patrocinador.
+Todos los comandos de arriba son gratis. Los patrocinadores ayudan a que Hoyo Buddy siga funcionando y en desarrollo, y como agradecimiento reciben ventajas. Para saber cómo convertirte en patrocinador y ver la lista de ventajas, visita [sponsor.seria.moe](https://sponsor.seria.moe).

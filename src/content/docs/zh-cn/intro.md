@@ -4,7 +4,7 @@ title: "简介"
 
 ![Banner](../../../assets/images/branding/zh_CN_banner.png)
 
-Hoyo Buddy 是一款为 Hoyoverse 游戏玩家量身订做的 Discord 机器人, 功能丰富、易于使用且设计精美。
+Hoyo Buddy 的说明文档，为用户提供帮助与信息。
 
 - [开始使用](/zh-cn/getting-started/)
 - [官方网站](https://hb.seria.moe/)

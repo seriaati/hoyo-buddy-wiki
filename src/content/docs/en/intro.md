@@ -4,7 +4,7 @@ title: "Overview"
 
 ![Banner](../../../assets/images/branding/en_banner.png)
 
-Hoyo Buddy is a feature rich, easy to use, and beautifully designed Discord bot made for Hoyoverse gamers.
+Hoyo Buddy's documentation for providing help and information for our users.
 
 - [Try it out](/en/getting-started/)
 - [Official website](https://hb.seria.moe/)

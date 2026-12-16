@@ -80,7 +80,7 @@ export default defineConfig({
       // Fallback for pages where no description can be derived from the body
       // (e.g. the release notes). Per-page descriptions come from src/routeData.ts.
       description:
-        'Hoyo Buddy is a feature rich, easy to use, and beautifully designed Discord bot made for Hoyoverse gamers.',
+        "Hoyo Buddy's documentation for providing help and information for our users.",
       // Adjusts link preview embeds (Open Graph tags): site name, banner
       // image, and body-derived page descriptions.
       routeMiddleware: './src/routeData.ts',
