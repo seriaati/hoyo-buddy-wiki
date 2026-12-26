@@ -4,6 +4,39 @@ title: "Notas de la versión"
 
 Únete a nuestro [servidor de Discord](https://link.seria.moe/hb-dc) para recibir notificaciones cuando se publiquen nuevas versiones.
 
+## v2026.12.26
+
+### Nuevas Funciones
+
+- Petit Planet ya está disponible para todos. Ya no hace falta ser patrocinador para añadir cuentas de Petit Planet.
+- (`/starmigo-market`) Se añadió un nuevo comando para ver los precios de tus cultivos y las existencias de tu tienda en Petit Planet, consultar las publicaciones de otros jugadores en los tablones del mercado verde y de la tienda, y comparar los precios de los cultivos entre los usuarios de Hoyo Buddy de tu servidor. Comparte tu código estelar para ver en qué planetas vender tus cultivos.
+- (`/settings`) Se añadieron ajustes de Petit Planet para aportar datos del mercado (activado de forma predeterminada; tu nombre y tu UID nunca se muestran) y compartir tu código estelar (desactivado de forma predeterminada).
+- (`/reminders`) Se añadieron recordatorios de Petit Planet para cuando haya existencias de objetos de tu lista de deseos de la tienda, un cultivo alcance tu precio objetivo, los cultivos estén a punto de cambiar o no hayas iniciado sesión en el juego ese día.
+- (`/search`) Se añadió un interruptor de fortalecimiento de personaje a las habilidades, los rastros y los eidolones de los personajes fortalecidos de HSR. La versión fortalecida se muestra de forma predeterminada.
+- (`/profile hsr`) Se añadieron datos de tarjetas de Ellen y Astra Yao.
+
+### Mejoras
+
+- (`/mimo`) Ahora se elige automáticamente tu cuenta de Genshin en cada temporada de Mimo Viajero, para que las tareas automáticas sigan funcionando sin tener que configurarlo en HoYoLAB. Si tienes cuentas en más de una región, elige una en los ajustes de Mimo Viajero de `/settings`.
+- Los botones de ajustes de `/accounts`, `/check-in` y `/mimo` ahora abren directamente el menú de ajustes, y `/check-in` y `/mimo` tienen un nuevo botón para los ajustes de notificaciones.
+- (`/redeem`, `/gacha-log import`) Se añadió un botón de ajustes para las cuentas compatibles con el canje automático de códigos o la importación automática de registros del gacha.
+- (`/notes`) El botón de recordatorios ahora abre el menú completo de recordatorios, donde puedes cambiar de cuenta y de tipo de recordatorio.
+- (`/notes`) Se eliminó la opción `user`.
+
+### Corrección de errores
+
+- (`/gacha-log view`) Se corrigió que las armas promocionales de Genshin con apóstrofo en su nombre en inglés, como Lápida del Lobo (Wolf's Gravestone), contaran como derrota en el 75/25.
+- (`/gacha-log view`) Ya no se muestra el resultado del 50/50 en el Gachapón recopilatorio, porque no se puede determinar a partir del registro del gacha.
+- (`/mimo`) Se corrigió que la compra automática de los patrocinadores a veces se perdiera el momento en que se reponen los objetos.
+- (`/mimo`) Se corrigió un error de la compra automática al terminar el evento.
+- (`/challenge`) Se corrigieron más errores al ver el historial de desafíos anteriores.
+- (`/settings`) Se corrigió un error en el selector de personajes de la compañía automática cuando una página tiene pocos personajes.
+- Se corrigió un error al usar los botones de un mensaje antiguo de un menú que ya ha cambiado. Ahora se te indica que vuelvas a usar el comando.
+
+### Registro de cambios
+
+Consulta la [lista completa de cambios](https://github.com/seriaati/hoyo-buddy/compare/v1.20.0...v2026.12.26) en GitHub.
+
 ## v1.20.0
 
 ### Nuevas Funciones

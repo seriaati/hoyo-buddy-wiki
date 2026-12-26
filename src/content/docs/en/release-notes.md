@@ -4,6 +4,39 @@ title: "Release Notes"
 
 Join our [Discord server](https://link.seria.moe/hb-dc) to get notified when new versions are released.
 
+## v2026.12.26
+
+### New Features
+
+- Petit Planet is now open to everyone. Adding Petit Planet accounts no longer requires being a sponsor.
+- (`/starmigo-market`) Add new command to view your Petit Planet crop prices and shop stock, browse other players' Greenmarket and shop posts, and compare crop prices between Hoyo Buddy users on your server. Share your Star Code to see which planets to sell your crops at.
+- (`/settings`) Add Petit Planet settings for contributing market data (on by default, your name and UID are never shown) and sharing your Star Code (off by default).
+- (`/reminders`) Add Petit Planet reminders for shop wishlist items in stock, crops reaching your target price, crops about to rotate, and days you haven't logged in to the game.
+- (`/search`) Add a character enhancement toggle to the skills, traces, and eidolons of enhanced HSR characters. The enhanced version is shown by default.
+- (`/profile hsr`) Add Ellen and Astra Yao card data.
+
+### Improvements
+
+- (`/mimo`) Automatically choose your Genshin account for each Traveling Mimo season, so auto tasks keep working without setting it up on HoYoLAB. If you have accounts in more than one region, choose one in the Traveling Mimo settings of `/settings`.
+- The settings buttons in `/accounts`, `/check-in`, and `/mimo` now open the settings menu directly, and `/check-in` and `/mimo` have a new button for notification settings.
+- (`/redeem`, `/gacha-log import`) Add a settings button for accounts that support auto code redemption or auto gacha log import.
+- (`/notes`) The reminders button now opens the full reminders menu, where you can switch accounts and reminder types.
+- (`/notes`) Remove the `user` option.
+
+### Bug Fixes
+
+- (`/gacha-log view`) Fix featured Genshin weapons with an apostrophe in their name, such as Wolf's Gravestone, counting as a lost 75/25.
+- (`/gacha-log view`) Hide the 50/50 result for Chronicled Wish, as it can't be determined from the gacha log.
+- (`/mimo`) Fix sponsors' auto buy sometimes missing the moment items restock.
+- (`/mimo`) Fix an auto buy error when the event ends.
+- (`/challenge`) Fix more errors when viewing older challenge history.
+- (`/settings`) Fix an error in the auto accompany character selector when a page has only a few characters.
+- Fix an error when using buttons on an older message of a menu that has since changed. It now tells you to run the command again.
+
+### Changelog
+
+See the [full list of changes](https://github.com/seriaati/hoyo-buddy/compare/v1.20.0...v2026.12.26) on GitHub.
+
 ## v1.20.0
 
 ### New Features

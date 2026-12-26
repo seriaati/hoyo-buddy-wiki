@@ -11,7 +11,7 @@ Hoyo Buddy tích hợp các tính năng từ tất cả game của Hoyoverse, h�
 | /card-settings | Tùy chỉnh giao diện thẻ xây dựng nhân vật. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /mimo | Tự động hoàn thành nhiệm vụ Mimo Du Lịch và mua quà. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /notes | Xem ghi chú thời gian thực và tạo lời nhắc. | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| /reminders | Thiết lập lời nhắc ghi chú thời gian thực, cày nguyên liệu và sự kiện web. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| /reminders | Thiết lập lời nhắc ghi chú thời gian thực, cày nguyên liệu, sự kiện web và Petit Planet. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | /redeem | Tự tay và tự động đổi mã quà. | ✅ | ✅ | ✅ | ❌ | ✅[*](#ghi-chú) | ✅ |
 | /check-in | Tự động nhận quà điểm danh HoYoLAB/Miyoushe. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | /accompany | Tự động ghé thăm nhân vật HoYoLAB mỗi ngày. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
@@ -23,6 +23,7 @@ Hoyo Buddy tích hợp các tính năng từ tất cả game của Hoyoverse, h�
 | /events | Xem các sự kiện và các banner đang diễn ra trong game. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /exploration | Xem thống kê khu vục thám hiểm. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | /lunar-arcana | Xem bộ thẻ Thánh Bài Ánh Trăng Nhà Hát Giả Tưởng của bạn. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| /starmigo-market | Xem giá cây trồng, hàng trong tiệm và bài đăng trên chợ của người chơi khác trong Petit Planet. | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | /lb view | Xem bảng xếp hạng. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /lb akasha | Xem bảng xếp hạng sát thương nhân vật. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | /farm reminder | Đặt lời nhắc cho nguyên liệu cày cho một nhân vật/vũ khí. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
