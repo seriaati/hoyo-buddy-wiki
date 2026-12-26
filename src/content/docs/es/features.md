@@ -11,7 +11,7 @@ Hoyo Buddy integra funciones de todos los juegos de Hoyoverse, con soporte tanto
 | /card-settings | Personaliza cómo se ven tus tarjetas de build de personajes. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /mimo | Completa automáticamente tareas de Mimo Viajero y compra recompensas. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /notes | Consulta notas en tiempo real y configura recordatorios. | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| /reminders | Configura recordatorios de notas en tiempo real, de farmeo y de eventos web. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| /reminders | Configura recordatorios de notas en tiempo real, de farmeo, de eventos web y de Petit Planet. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | /redeem | Canjeo automático y manual de códigos de regalo. | ✅ | ✅ | ✅ | ❌ | ✅[*](#notas) | ✅ |
 | /check-in | Recompensas diarias automáticas de HoYoLAB/Miyoushe. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | /accompany | Acompañamiento automático diario de personajes de HoYoLAB. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
@@ -23,6 +23,7 @@ Hoyo Buddy integra funciones de todos los juegos de Hoyoverse, con soporte tanto
 | /events | Ver eventos y banners activos en el juego. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /exploration | Ver estadísticas de exploración de áreas. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | /lunar-arcana | Consulta tu colección de cartas de Arcanos lunares del Teatro Fantasía. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| /starmigo-market | Consulta los precios de los cultivos, las existencias de la tienda y las publicaciones del mercado de otros jugadores en Petit Planet. | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | /lb view | Ver tablas de clasificación. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /lb akasha | Ver tabla de daño de personajes. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | /farm reminder | Configura recordatorios para farmear materiales de personajes/armas. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |

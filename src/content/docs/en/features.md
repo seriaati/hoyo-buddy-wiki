@@ -11,7 +11,7 @@ Hoyo Buddy integrates features from all Hoyoverse games, supporting both HoYoLAB
 | /card-settings | Customize how your character build cards look. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /mimo | Automatic Traveling Mimo task completion and reward buying. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /notes | View real-time notes and set reminders. | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| /reminders | Set up real-time notes, farm, and web event reminders. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| /reminders | Set up real-time notes, farm, web event, and Petit Planet reminders. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | /redeem | Automatic and manual gift code redemption. | ✅ | ✅ | ✅ | ❌ | ✅[*](#notes) | ✅ |
 | /check-in | Automatic HoYoLAB/Miyoushe daily reward check-in. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | /accompany | Automatic HoYoLAB character accompany check-in. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
@@ -23,6 +23,7 @@ Hoyo Buddy integrates features from all Hoyoverse games, supporting both HoYoLAB
 | /events | View on-going in-game events and banners. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /exploration | View area exploration statistics. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | /lunar-arcana | View your Imaginarium Theater Lunar Arcana card collection. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| /starmigo-market | View Petit Planet crop prices, shop stock, and other players' market posts. | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | /lb view | View leaderboards. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | /lb akasha | View character damage leaderboard. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | /farm reminder | Set reminders for farming materials for a character/weapon. | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
