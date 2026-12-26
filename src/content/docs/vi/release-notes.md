@@ -4,6 +4,39 @@ title: "Ghi chú phát hành"
 
 Tham gia [Máy chủ Discord](https://link.seria.moe/hb-dc) của chúng tôi để nhận thông báo khi có phiên bản mới.
 
+## v2026.12.26
+
+### Tính năng mới
+
+- Petit Planet giờ đã mở cho tất cả mọi người. Bạn không cần là nhà tài trợ để thêm tài khoản Petit Planet nữa.
+- (`/starmigo-market`) Thêm lệnh mới để xem giá cây trồng và hàng trong tiệm của bạn ở Petit Planet, xem bài đăng của người chơi khác trên Bảng Chợ Xanh và Bảng Cửa Hàng, và so sánh giá cây trồng giữa những người dùng Hoyo Buddy trên máy chủ của bạn. Chia sẻ Mã Trời Sao của bạn để xem nên bán cây trồng ở hành tinh nào.
+- (`/settings`) Thêm cài đặt Petit Planet để đóng góp dữ liệu chợ (bật theo mặc định, tên và UID của bạn không bao giờ được hiển thị) và chia sẻ Mã Trời Sao (tắt theo mặc định).
+- (`/reminders`) Thêm lời nhắc Petit Planet khi vật phẩm trong danh sách mong muốn có hàng trong tiệm, cây trồng đạt giá mục tiêu, các loại cây trồng sắp thay đổi, và khi hôm đó bạn chưa đăng nhập vào game.
+- (`/search`) Thêm nút bật/tắt Cường hóa nhân vật cho kỹ năng, Vết Tích và Tinh Hồn của các nhân vật HSR được cường hóa. Phiên bản cường hóa được hiển thị theo mặc định.
+- (`/profile hsr`) Thêm dữ liệu thẻ nhân vật Ellen và Astra Yao.
+
+### Cải thiện
+
+- (`/mimo`) Tự động chọn tài khoản Genshin của bạn cho mỗi mùa Mimo Du Lịch, nhờ đó tác vụ tự động vẫn hoạt động mà không cần thiết lập trên HoYoLAB. Nếu bạn có tài khoản ở nhiều khu vực, hãy chọn một khu vực trong cài đặt Mimo Du Lịch của `/settings`.
+- Nút cài đặt trong `/accounts`, `/check-in` và `/mimo` giờ mở thẳng menu cài đặt, đồng thời `/check-in` và `/mimo` có thêm nút cài đặt thông báo.
+- (`/redeem`, `/gacha-log import`) Thêm nút cài đặt cho các tài khoản hỗ trợ tự động đổi mã hoặc tự động nhập nhật ký gacha.
+- (`/notes`) Nút lời nhắc giờ mở menu lời nhắc đầy đủ, nơi bạn có thể chuyển tài khoản và loại lời nhắc.
+- (`/notes`) Xóa tùy chọn `user`.
+
+### Sửa lỗi
+
+- (`/gacha-log view`) Sửa lỗi vũ khí Genshin được tăng tỷ lệ có dấu nháy đơn trong tên tiếng Anh, như Đường Cùng Của Sói (Wolf's Gravestone), bị tính là thua 75/25.
+- (`/gacha-log view`) Ẩn kết quả 50/50 của Sử Ký Cầu Nguyện vì không thể xác định được từ nhật ký gacha.
+- (`/mimo`) Sửa lỗi tự động mua của nhà tài trợ đôi khi bỏ lỡ thời điểm vật phẩm được mở bán lại.
+- (`/mimo`) Sửa lỗi tự động mua khi sự kiện kết thúc.
+- (`/challenge`) Sửa thêm các lỗi khi xem lịch sử thử thách cũ.
+- (`/settings`) Sửa lỗi ở phần chọn nhân vật tự động Ghé Thăm khi một trang chỉ có vài nhân vật.
+- Sửa lỗi khi dùng nút trên tin nhắn cũ của một menu đã thay đổi. Giờ bạn sẽ được nhắc chạy lại lệnh.
+
+### Nhật ký thay đổi
+
+Xem [danh sách thay đổi đầy đủ](https://github.com/seriaati/hoyo-buddy/compare/v1.20.0...v2026.12.26) trên GitHub.
+
 ## v1.20.0
 
 ### Tính năng mới
